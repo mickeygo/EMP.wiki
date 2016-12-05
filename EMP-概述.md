@@ -1,18 +1,23 @@
  EMP （Enterprise Manager Platform），一套简单的基于 ASP.NET 的企业管理平台，集合了 .NET 许多常用的功能，可以更高效地开发系统。
 
- 功能模块：
-*  EntityFramework 仓储
+ 后端功能模块：
+*  基于 EntityFramework 框架的仓储
 *  Unit of work 工作单元
-*  简单的 Event Bus
-*  即时通讯
-*  ADO.NET & ORM 数据存储，可用于 MSSQl、MySQL、Oracle、SQLite 数据库
+*  简单的 Event Bus 事件总线
+*  基于 SignalR 的即时通讯
+*  基于 Dapper 的轻量级 ORM 数据存储框架，可用于 MSSQl、MySQL、Oracle、SQLite 数据库
 *  IoC 功能
 *  AOP 功能
-*  Excel 2003/2007 上传/下载功能
+*  Excel 2003/2007+ 上传/下载功能
 *  SMTP 邮件功能
-*  连接 SAP RFC 功能
+*  SAP RFC 功能
 *  基于 Memory 和 Redis 的缓存功能
 *  基于 Claim 的身份验证功能
 *  基于 RabbitMQ 的消息队列
-*  响应式 UI
-*  多功能 UI 插件集合
+*  基于 NLog 的系统日志记录组件
+
+前端功能模块
+*  基于 bootstrap 的响应式 UI 框架
+*  datatables 组件
+*  bootstrap 编辑器
+*  基于 bootstrap 的 toastr 通知组件
