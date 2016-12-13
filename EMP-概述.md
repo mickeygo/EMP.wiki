@@ -3,23 +3,25 @@
 **框架**  
 *  采用 领域驱动设计（DDD）和 CQRS 设计思想  
 *  基于 EDA（基于事件驱动）设计  
+*  组件模块化
 
 
 **后端功能模块**
 *  IoC 功能
 *  AOP 功能
-*  基于 EntityFramework 框架的仓储
 *  Unit of work 工作单元
 *  简单的 Event Bus 事件总线
-*  基于 SignalR 的即时通讯
-*  基于 Dapper 的轻量级 ORM 数据存储框架，可用于 MSSQl、MySQL、Oracle、SQLite 数据库
-*  Excel 2003/2007+ 上传/下载功能
 *  SMTP 邮件功能
-*  SAP RFC 功能
-*  基于 Memory 和 Redis 的缓存功能
+*  基于 Memory 的缓存功能
 *  基于 Claim 的身份验证功能
-*  基于 RabbitMQ 的消息队列
-*  基于 NLog 组件的系统日志记录功能
+*  扩展 -- 基于 EntityFramework 6 框架的仓储
+*  扩展 -- 基于 Dapper 的轻量级 ORM 数据存储框架，可用于 MSSQl、MySQL、Oracle、SQLite 数据库
+*  扩展 -- 基于 SignalR 的即时通讯
+*  扩展 -- 基于 RabbitMQ 的消息队列
+*  扩展 -- 基于 NLog 组件的系统日志记录功能
+*  扩展 -- Redis 的缓存功能
+*  插件 -- Excel 2003/2007+ 上传/下载功能
+*  插件 -- SAP RFC 功能
 
 
 **前端功能模块**
