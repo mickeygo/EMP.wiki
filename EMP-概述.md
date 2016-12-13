@@ -15,7 +15,7 @@
 *  基于 Memory 的缓存功能
 *  基于 Claim 的身份验证功能
 *  扩展 -- 基于 EntityFramework 6 框架的仓储
-*  扩展 -- 基于 Dapper 的轻量级 ORM 数据存储框架，可用于 MSSQl、MySQL、Oracle、SQLite 数据库
+*  扩展 -- 基于 Dapper 的轻量级 ORM 数据存储框架，可用于 MSSQL、MySQL、Oracle、SQLite 数据库
 *  扩展 -- 基于 SignalR 的即时通讯
 *  扩展 -- 基于 RabbitMQ 的消息队列
 *  扩展 -- 基于 NLog 组件的系统日志记录功能
