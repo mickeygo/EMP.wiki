@@ -1,6 +1,10 @@
  EMP （Enterprise Manager Platform），一套简单的基于 ASP.NET 的企业管理平台，集合了 .NET 许多常用的功能，可以更高效地开发系统。
 
- 后端功能模块：
+**框架**  
+*  采用 领域驱动设计（DDD）和 CQRS 设计思想  
+*  基于 EDA（基于事件驱动）设计  
+
+**后端功能模块**
 *  IoC 功能
 *  AOP 功能
 *  基于 EntityFramework 框架的仓储
@@ -16,7 +20,7 @@
 *  基于 RabbitMQ 的消息队列
 *  基于 NLog 组件的系统日志记录功能
 
-前端功能模块
+**前端功能模块**
 *  基于 bootstrap 的响应式 UI 框架
 *  datatables 组件
 *  bootstrap 编辑器
