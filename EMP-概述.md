@@ -5,6 +5,9 @@
 *  基于 EDA（基于事件驱动）设计  
 *  组件模块化
 
+**架构图**  
+![DotPlatformArchitecture](https://www.processon.com/chart_image/5850c118e4b07016a82f3d90.png)
+
 **后端功能模块**
 *  IoC 功能
 *  AOP 功能
