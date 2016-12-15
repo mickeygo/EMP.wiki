@@ -29,4 +29,4 @@ EDA是一种以事件（Event）为媒介，实现组件或服务之间最大松
 传统面向接口编程是以接口为媒介，实现调用接口者和接口实现者之间的解耦，但是这种解耦程度不是很高，如果接口发生变化，双方代码都需要变动，而事件驱动则是调用者和被调用者互相不知道对方，两者只和中间消息队列耦合。  
 EDA 在 DDD 中典型用法就是使用事件总线（Event Bus）。事件总线将注册的事件发送到相关联的事件处理者上，以 生产者/消费者 模式实现最大程度上的解耦。
 
-![EventBus](https://www.processon.com/chart_image/58523df0e4b05a028471d4a4.png)
+![EventBus](https://www.processon.com/chart_image/58523f23e4b05a028471fa71.png)
