@@ -7,7 +7,7 @@
 *  多租户功能
 
 
-**框架图**  
+**功能组织**  
 ![DotPlatformArchitecture](https://www.processon.com/chart_image/5850c118e4b07016a82f3d90.png)
 
 
