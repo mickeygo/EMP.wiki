@@ -6,9 +6,12 @@
 *  组件模块化
 *  多租户功能
 
+**框架**  
+![DotPlatformArchitecture](https://www.processon.com/chart_image/5851e65be4b07ab5f2c01ac4.png)
+
 
 **功能组织**  
-![DotPlatformArchitecture](https://www.processon.com/chart_image/5850c118e4b07016a82f3d90.png)
+![DotPlatformFunction](https://www.processon.com/chart_image/5850c118e4b07016a82f3d90.png)
 
 
 **后端功能模块**
